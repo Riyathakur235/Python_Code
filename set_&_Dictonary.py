@@ -46,6 +46,7 @@ print(s1.intersection(s2))
 # word = input("enter the word you want meaning of: ")
 # print(words[word])
 
+# sets 
 s=set()
 n= input("Enter number : ")
 s.add(int(n))
