@@ -53,20 +53,20 @@
 
 
 # Merge two dictionaries and sum values for common keys.
-dict1 = {'a': 10, 'b': 20, 'c': 30}
-dict2 = {'b': 15, 'c': 25, 'd': 35}
+# dict1 = {'a': 10, 'b': 20, 'c': 30}
+# dict2 = {'b': 15, 'c': 25, 'd': 35}
 
-result = {}
-for key in dict1:
-    result[key] = dict1[key]
+# result = {}
+# for key in dict1:
+#     result[key] = dict1[key]
     
-for key in dict2:
-    if key in result: 
-        result[key] = result[key] +dict2[key]
-    else:
-        result[key] = dict2[key]
+# for key in dict2:
+#     if key in result: 
+#         result[key] = result[key] +dict2[key]
+#     else:
+#         result[key] = dict2[key]
         
-print(result)         
+# print(result)         
 
 
 # Function with default parameter
