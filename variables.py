@@ -20,3 +20,12 @@ b=int(input("Enter the number2:"))
 print(a>b)
 
 # Merge two lists
+def MergeList(self, list1, list2):
+    dummy = listNode(-1)
+    current =dummy
+    while list1 and list2:
+        if list1.val <= list2.val:
+            current.next = list1
+            list1 = list1.next
+        else:
+            
