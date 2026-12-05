@@ -15,9 +15,9 @@
 # a=input("enter the value of a: ")
 # print(type(a))
 
-a=int(input("Enter the number1:"))
-b=int(input("Enter the number2:"))
-print(a>b)
+# a=int(input("Enter the number1:"))
+# b=int(input("Enter the number2:"))
+# print(a>b)
 
 # Merge two lists
 def MergeList(self, list1, list2):
@@ -28,4 +28,12 @@ def MergeList(self, list1, list2):
             current.next = list1
             list1 = list1.next
         else:
-            
+            current.next = list2 
+            list2 = list2.next
+        current = current.next
+    if list1:
+        current.next = list1
+    else:
+        current.next = list2
+        
+    return dummy.next        
