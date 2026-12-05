@@ -19,21 +19,24 @@
 # b=int(input("Enter the number2:"))
 # print(a>b)
 
-# Merge two lists
-def MergeList(self, list1, list2):
-    dummy = listNode(-1)
-    current =dummy
-    while list1 and list2:
-        if list1.val <= list2.val:
-            current.next = list1
-            list1 = list1.next
+# Merge two lists        
+def mergeTwoLists(list1, list2):
+    result = []
+    i = 0
+    j = 0
+    while i < len(list1) and j < len(list2):
+        if list1[i] <= list2[j]:
+            result.append(list1[i])
+            i += 1
         else:
-            current.next = list2 
-            list2 = list2.next
-        current = current.next
-    if list1:
-        current.next = list1
-    else:
-        current.next = list2
-        
-    return dummy.next        
+            result.append(list2[j])
+            j += 1
+
+    result.extend(list1[i:])
+    result.extend(list2[j:])
+
+    return result
+
+list1 = [1, 2, 4]
+list2 = [1, 3, 4]
+print(mergeTwoLists(list1, list2))
