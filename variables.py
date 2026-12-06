@@ -31,7 +31,6 @@ def mergeTwoLists(list1, list2):
         else:
             result.append(list2[j])
             j += 1
-
     result.extend(list1[i:])
     result.extend(list2[j:])
 
