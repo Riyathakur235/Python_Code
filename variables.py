@@ -19,6 +19,7 @@
 # b=int(input("Enter the number2:"))
 # print(a>b)
 
+
 # Merge two lists        
 def mergeTwoLists(list1, list2):
     result = []
