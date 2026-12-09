@@ -2,6 +2,7 @@
 # b=2
 # print(a+b)
 
+
 # type function
 # a=56.8
 # b=float(a)
