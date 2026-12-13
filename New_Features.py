@@ -148,6 +148,7 @@ try:
 except ZeroDivisionError as v:
     print("Infinite")
 
+
 # Stores the multiplication table generated in problem 3 in a file named Tables.txt.
 # n=int(input("Enter a number : "))
 # table =[n*i for i in range(1,11)]
