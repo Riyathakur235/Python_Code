@@ -90,7 +90,6 @@ class Vector:
     def __add__(self, other):
         result =Vector(self.x+ other.x, self.y+other.y, self.z+other.z)
         return result
-    
     def __mul__(self,other):
         result =self.x * other.x+self.y*other.y+ self.z*other.z
         return result
