@@ -1,12 +1,11 @@
 Name,City,Hours,Maths,Science,Average,Grade,Result
-  ram,Indore,5.0,80.0,75,77.5,B,Pass
-SITA ,Bhopal,4.0,70.0,65,67.5,B,Pass
+Ram,Indore,5.0,80.0,75,77.5,B,Pass
+Sita,Bhopal,4.0,70.0,65,67.5,B,Pass
 Riya,Jabalpur,6.0,85.0,80,82.5,A,Pass
-amit,Indore,2.0,55.0,50,52.5,C,Pass
+Amit,Indore,2.0,55.0,50,52.5,C,Pass
 Neha,Bhopal,7.0,90.0,88,89.0,A,Pass
 Karan,Jabalpur,3.0,60.0,58,59.0,C,Pass
 Pooja,Indore,8.0,95.0,92,93.5,A,Pass
-Riya,Jabalpur,6.0,85.0,80,82.5,A,Pass
 Sunil,Bhopal,1.0,35.0,40,37.5,Fail,Fail
 Meena,Indore,5.0,75.0,70,72.5,B,Pass
 Arjun,Jabalpur,4.0,65.0,60,62.5,B,Pass
